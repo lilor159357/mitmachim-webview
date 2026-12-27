@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מתמחים טופ</string>
+    <string name="opened_in_browser">נפתח בדפדפן חיצוני</string>
+    <string name="blocked_link_notice">קישור זה נחסם באפליקציה</string>
+    <string name="blocked_no_browser_title">האתר נחסם</string>
+    <string name="blocked_no_browser_message">הקישור ל-%1$s נחסם כי אינו שייך לאתר מתמחים טופ ואין דפדפן מותקן במכשיר.</string>
+    <string name="blocked_no_browser_message_generic">הקישור נחסם כי אינו שייך לאתר מתמחים טופ ואין דפדפן מותקן במכשיר.</string>
+    <string name="dialog_ok">אישור</string>
+    <string name="error_title">לא ניתן לטעון את העמוד</string>
+    <string name="error_message">בדוק את החיבור לאינטרנט ונסה שוב.</string>
+    <string name="retry">נסה שוב</string>
+    <string name="go_home">דף הבית</string>
+    <string name="ssl_error_blocked">חיבור לא מאובטח נחסם</string>
+    <string name="download_started">ההורדה התחילה…</string>
+    <string name="download_failed">לא ניתן להוריד את הקובץ</string>
+</resources>
